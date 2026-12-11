@@ -1,0 +1,243 @@
+{
+  "meshes": {
+    "turtlebot3_description/meshes/bases/burger_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          68.77350616455078,
+          74.17273712158203,
+          162.46592712402344
+        ],
+        "aabb_min": [
+          -68.77350616455078,
+          -74.17273712158203,
+          -10.1225004196167
+        ],
+        "area": 313945.96815875557,
+        "centroid": [
+          2.213303664679217,
+          0.1408608724494039,
+          60.23696007970366
+        ],
+        "digest": "b826928024999d237e0fea8d68ec5261422de039d0069e0550dbb8e0e831fd45",
+        "triangles": 96524
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0029785989466751405,
+        13.255188192701691,
+        22.780838252811865
+      ],
+      "normals": "smoothed",
+      "sha256": "e41bbc9ba8e0f5f7dc853921f344f50d182d30f3218fa76ee4643dd80985f7c4",
+      "smooth_angle": 30.0,
+      "source": "turtlebot3_description/meshes/bases/burger_base.stl",
+      "source_sha256": "7d7f3329a437b43bbcbbec59f9a2d1df1d88b59c3882c543d979baf73670f025"
+    },
+    "turtlebot3_description/meshes/bases/waffle_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          137.8000030517578,
+          139.39999389648438,
+          113.4000015258789
+        ],
+        "aabb_min": [
+          -132.77349853515625,
+          -139.39999389648438,
+          -10.1225004196167
+        ],
+        "area": 683180.3217076571,
+        "centroid": [
+          3.480027875696687,
+          0.2574479548307318,
+          45.30234676340901
+        ],
+        "digest": "152c4d9ddd14a2987f2882bbeb22b087f642d08cf8f1817dab522d586085bacc",
+        "triangles": 325838
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.002764470286868469,
+        12.829821331595634,
+        21.573057390602607
+      ],
+      "normals": "smoothed",
+      "sha256": "636b9dbee794e991a16714af04e5b981fbebfffd89373c7c0dad7e96404748e6",
+      "smooth_angle": 30.0,
+      "source": "turtlebot3_description/meshes/bases/waffle_base.stl",
+      "source_sha256": "fcc85458c31f6c4bf2afdc93469128c49723189c5a4c07b8c91baebc132e9a0d"
+    },
+    "turtlebot3_description/meshes/bases/waffle_pi_base.glb": {
+      "geometry": {
+        "aabb_max": [
+          141.27273559570312,
+          139.39999389648438,
+          108.80000305175781
+        ],
+        "aabb_min": [
+          -132.77349853515625,
+          -139.39999389648438,
+          -10.1225004196167
+        ],
+        "area": 652538.7903882649,
+        "centroid": [
+          5.232932959759111,
+          -0.6440605659084961,
+          44.34856337526241
+        ],
+        "digest": "940a631b1a77bee6ffe8c846ae19196b3a6065c26edef1d22beac382b70bfd18",
+        "triangles": 157576
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0016485084640984675,
+        12.440693614826934,
+        21.81278556565313
+      ],
+      "normals": "smoothed",
+      "sha256": "138295a58a61352fe07bc043801277a1556181ea74ffed4af3c228f2372d32e4",
+      "smooth_angle": 30.0,
+      "source": "turtlebot3_description/meshes/bases/waffle_pi_base.stl",
+      "source_sha256": "706230121a287ff953c4c84d344014a147fc27615b0e95221aaf04cb0dca7e42"
+    },
+    "turtlebot3_description/meshes/sensors/lds.glb": {
+      "geometry": {
+        "aabb_max": [
+          60.84831619262695,
+          34.5,
+          9.0
+        ],
+        "aabb_min": [
+          -32.9998779296875,
+          -34.38481903076172,
+          -30.200000762939453
+        ],
+        "area": 59872.28233369796,
+        "centroid": [
+          4.710160624927149,
+          0.03234211270281743,
+          -9.236702066305124
+        ],
+        "digest": "80e5c848c3557f59cd5bf57a9e9af026cbd05befed2f3a9ee9d9e66ae6736991",
+        "triangles": 14566
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0010879568933222195,
+        10.827273866299842,
+        22.635414362758503
+      ],
+      "normals": "smoothed",
+      "sha256": "2bdb046b17990fc356ab936f235606cbfc284d96cee1e1a965405abc9c43fbfa",
+      "smooth_angle": 30.0,
+      "source": "turtlebot3_description/meshes/sensors/lds.stl",
+      "source_sha256": "98f0bd7046159f83caab9509293112ef13534368535669124b91b5114c3132f6"
+    },
+    "turtlebot3_description/meshes/sensors/r200.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.1300000018040519,
+          0.020000000277546448,
+          0.005699999739974149
+        ],
+        "aabb_min": [
+          0.0,
+          0.0,
+          -0.0006146885165234442
+        ],
+        "area": 0.007460155911691086,
+        "centroid": [
+          0.06670544549059568,
+          0.009721124834760148,
+          0.002815538783491023
+        ],
+        "digest": "fd086eec219419399adadf73ea17d3e06a0a4c33b731381e6036058ebdd3b4b6",
+        "triangles": 1572
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.7413837910735213,
+        8.499291527576815,
+        10.47275174816675
+      ],
+      "normals": "smoothed",
+      "sha256": "990d6a72a671d8707dec40395517f9bf5b0519de47a50e9555c21d16535dd039",
+      "smooth_angle": 30.0,
+      "source": "turtlebot3_description/meshes/sensors/r200.dae",
+      "source_sha256": "ef8122d367ec4abc4ff5b1aa31c9c90f161648907ad9da7c503db1244692342a"
+    },
+    "turtlebot3_description/meshes/wheels/left_tire.glb": {
+      "geometry": {
+        "aabb_max": [
+          32.99998092651367,
+          9.100000381469727,
+          32.99998092651367
+        ],
+        "aabb_min": [
+          -32.99998092651367,
+          -9.100000381469727,
+          -32.99998092651367
+        ],
+        "area": 28313.082895612977,
+        "centroid": [
+          -0.016877953634441546,
+          -0.7052137702430996,
+          0.0184993523408192
+        ],
+        "digest": "4b6459e056c465dbf935d48fae0de9a09ba393e41c0491d390b1b04317641097",
+        "triangles": 21672
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.684600414183845,
+        14.164556921362907,
+        26.538247650635892
+      ],
+      "normals": "smoothed",
+      "sha256": "d159f1e4a2dd273441efd33d5a930633f55c50e40cd4c410cf0d3361b50db95c",
+      "smooth_angle": 30.0,
+      "source": "turtlebot3_description/meshes/wheels/left_tire.stl",
+      "source_sha256": "578c9452ee51c2f71e5e6723b503d784e58a6ac317fa53ee308e645f204c8d6a"
+    },
+    "turtlebot3_description/meshes/wheels/right_tire.glb": {
+      "geometry": {
+        "aabb_max": [
+          32.99998092651367,
+          9.100000381469727,
+          32.99998092651367
+        ],
+        "aabb_min": [
+          -32.99998092651367,
+          -9.100000381469727,
+          -32.99998092651367
+        ],
+        "area": 28313.082895612984,
+        "centroid": [
+          0.018040389710836695,
+          0.7052137702431032,
+          -0.020540388711388986
+        ],
+        "digest": "a7d66d3844f8ad27740c8b9cea6d319a59ac566cfcd605493063a06ac5061246",
+        "triangles": 21672
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.684600414183845,
+        14.164556921362907,
+        26.538247650635892
+      ],
+      "normals": "smoothed",
+      "sha256": "6c29e8c2c41dd722f033ee6c6fcdf1a36cf3f3dbb19b6e9782e2651a85f8af96",
+      "smooth_angle": 30.0,
+      "source": "turtlebot3_description/meshes/wheels/right_tire.stl",
+      "source_sha256": "407aaf271ba7051c6186b220e1dc36b2a6eca688fced66a3347f49747b684596"
+    }
+  },
+  "schema": 2
+}
